@@ -152,19 +152,19 @@ If you would like to delete a group then type `/nldg group-name`. Doing this wil
 
 |Command and Usage|Description|
 |-----------------|-----------|
-|/nlcg <group> [group-type] [password)]| Creates a group, default is private unless public is specified|
-|/nldg <group>|Deletes a group|
-|/nlip <group> <player-name> [rank]| Invite player to the group, default is member unless another rank is specified|
-|/nljg <group> <password>|Join a password protected group|
-|/nlag <group>| Accept the invite the group|
-|/nlleg <group>|Leave a group group|
-|/nllg [page]|List groups|
-|/nllgt| List group types (private and public)|
-|/nllci| List all group invitations|
-|/nlrm <group> <member>|Remove a player from a group|
-|/nltg <group> <player>|Transfer ownership of a group to a player|
-|/nlsp <group> <password>|Add a password to a group|
-|/nlmp <group> <add> <Rank> <PermissionType>|Grant a permission to a rank within a group|
-|/nlmp <group> <remove> <Rank> <PermissionType>|Remove a permission from a rank within a group|
-|/nllp <group> <Rank>|List the permissions a rank has within a group|
-|/nltaai|Toggle auto acceptance of invites|
+|`/nlcg <group> [group-type] [password]`| Creates a group, default is private unless public is specified|
+|`/nldg <group>|Deletes a group`|
+|`/nlip <group> <player-name> [rank]`| Invite player to the group, default is member unless another rank is specified|
+|`/nljg <group> <password>`|Join a password protected group|
+|`/nlag <group>`| Accept the invite the group|
+|`/nlleg <group>`|Leave a group group|
+|`/nllg [page]`|List groups|
+|`/nllgt`| List group types (private and public)|
+|`/nllci`| List all group invitations|
+|`/nlrm <group> <member>`|Remove a player from a group|
+|`/nltg <group> <player>`|Transfer ownership of a group to a player|
+|`/nlsp <group> <password>`|Add a password to a group|
+|`/nlmp <group> <add> <Rank> <PermissionType>`|Grant a permission to a rank within a group|
+|`/nlmp <group> <remove> <Rank> <PermissionType>`|Remove a permission from a rank within a group|
+|`/nllp <group> <Rank>`|List the permissions a rank has within a group|
+|`/nltaai`|Toggle auto acceptance of invites|
