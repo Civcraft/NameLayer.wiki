@@ -60,7 +60,7 @@ Type `/nlj group-name password123` to join a passworded group.
 
 ## Listing Groups
 
-You can list your groups with `/nljg`
+You can list your groups with `/nllg`
 
 ## Ranks or PlayerTypes
 
