@@ -48,6 +48,8 @@ Though restricting access through a private group is safer, it may not always be
 
 Type `/nlc group-name private password123` to create a group with a password
 
+If you already have a private group and would like to add a password to it, use `/nlsp <group> <password>`.
+
 > **Note:** Password groups are very insecure, but work great with [ItemExchange](https://github.com/gmlaxfanatic/ItemExchange). Using ItemExhange, you can setup shops with that offer reduced prices for people in a group. You can use the group password as a promotion code so that those interested can enjoy a reduced price, while you enjoy increased business. TODO: Explain how to do this. Jawa is a jerk.
 
 ### Joining Passworded Groups
@@ -146,8 +148,23 @@ If you would like to delete a group then type `/nldg group-name`. Doing this wil
 
 # List of Commands
 
+> **Note:** <> = required, [] = optional
+
 |Command and Usage|Description|
 |-----------------|-----------|
-|/nlcg <name> (password)
-
-> **Note:** <> = required, 
+|/nlcg <group> [group-type] [password)]| Creates a group, default is private unless public is specified|
+|/nldg <group>|Deletes a group|
+|/nlip <group> <player-name> [rank]| Invite player to the group, default is member unless another rank is specified|
+|/nljg <group> <password>|Join a password protected group|
+|/nlag <group>| Accept the invite the group|
+|/nlleg <group>|Leave a group group|
+|/nllg [page]|List groups|
+|/nllgt| List group types (private and public)|
+|/nllci| List all group invitations|
+|/nlrm <group> <member>|Remove a player from a group|
+|/nltg <group> <player>|Transfer ownership of a group to a player|
+|/nlsp <group> <password>|Add a password to a group|
+|/nlmp <group> <add> <Rank> <PermissionType>|Grant a permission to a rank within a group|
+|/nlmp <group> <remove> <Rank> <PermissionType>|Remove a permission from a rank within a group|
+|/nllp <group> <Rank>|List the permissions a rank has within a group|
+|/nltaai|Toggle auto acceptance of invites|
