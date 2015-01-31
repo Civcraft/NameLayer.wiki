@@ -114,6 +114,8 @@ The invited player will have to type `/nla group-name` to accept the invitation.
 
 ### Leaving a Group
 
+Type `/nlleg group-name` to leave the group.
+
 ## Transferring a Group
 
 If you own a group and would like to transfer ownership type `/nlt group-name player-name` and it will transfer your ownership to that person. If there are multiple owners, then the other owners will not be affected.
