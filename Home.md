@@ -24,13 +24,13 @@
 
 # Creating Groups
 
-Type `/nlgc group-name` to create a group that you can add reinforcements. Creating the group makes you the group owner.
+Type `/nlcg group-name` to create a group that you can add reinforcements. Creating the group makes you the group owner.
 
 ## Private
 
-Type `/nlc group-name` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
+Type `/nlcg group-name` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
 
-> **Note:** By default, `/nlc` will create a private group unless otherwise specified.
+> **Note:** By default, `/nlcg` will create a private group unless otherwise specified.
 
 Private groups restrict access to those who are members of the group and have the permissions for them.
 
@@ -40,13 +40,13 @@ All the above is all fine and dandy, but what if you want to make a mailbox?
 
 The mailbox needs to be reinforced so a griefer can't break it easily, but publicly accessible. Adding everyone in the city to my personal mailbox group is too cumbersome. The solution is **publicly** reinforce it.
 
-Type `/nlc group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
+Type `/nlcg group-name public` to create a public group. This will allow anyone to access the container while not allowing them to bypass reinforcements if they try to break the container.
 
 ## Password Protected Groups
 
 Though restricting access through a private group is safer, it may not always be very convenient. An alternative is to make a create private group with a password. Instead of manually adding people to the group, you give your friend a password and they add themselves to the group.
 
-Type `/nlc group-name private password123` to create a group with a password
+Type `/nlcg group-name private password123` to create a group with a password
 
 If you already have a private group and would like to add a password to it, use `/nlsp <group> <password>`.
 
