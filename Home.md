@@ -5,8 +5,8 @@
   * [Public](#public)
   * [Password Protected Groups](#password-protected-groups) 
     * [Joining Passworded Groups](#joining-passworded-groups)
-  * [Listing Groups](#listing-groups)
 * [Group Management](#group-management)
+  * [Listing Groups](#listing-groups)
   * [Ranks or PlayerTypes](#ranks-or-playertypes)
     * [Permissions Breakdown](#permissions-breakdown)
     * [Editing PlayerType Permissions](#editing-playertype-permissions)
@@ -24,8 +24,7 @@
 
 # Creating Groups
 
-Type `nlgc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
-
+Type `/nlgc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
 
 ## Private
 
@@ -43,19 +42,71 @@ Type `/nlc group-name public` to create a public group. This will allow anyone t
 
 ## Password Protected Groups
 
+Though restricting access through a private group is safer, it may not always be very convenient. An alternative is to make a create private group with a password. Instead of manually adding people to the group, you give your friend a password and they add themselves to the group.
+
+Type `/nlc group-name private password123` to create a group with a password
+
+> **Note:** Password groups are very insecure, but work great with [ItemExchange](https://github.com/gmlaxfanatic/ItemExchange). Using ItemExhange, you can setup shops with that offer reduced prices for people in a group. You can use the group password as a promotion code so that those interested can enjoy a reduced price, while you enjoy increased business. TODO: Explain how to do this. Jawa is a jerk.
+
 ### Joining Passworded Groups
 
-## Listing Groups
+Type `/nlj group-name password123` to join a passworded group.
 
 # Group Management
 
+## Listing Groups
+
+You can list the people in a group with `/nllm group-name` or you could can show a specific player type with `/nlglm group-name player-type`.
+
 ## Ranks or PlayerTypes
+
+PlayerTypes are the ranks in a citadel group. Owner is the highest rank and member the lowest. Owners have all permissions and can always edit permissions for other groups (even if they try to remove perms permission from owners).
+
+1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS
+2. Admins - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
+3. Moderators - DOORS CHESTS BLOCKS MEMBERS CROPS
+4. Members - DOORS CHESTS
+5. Subgroup - TODO
 
 ### Permissions Breakdown
 
+|Permission Name|Function|
+|---|-------|
+|DOORS|Can open and close reinforced doors|
+|CHESTS|Can open and close reinforced chests|
+|BLOCKS|Can reinforce blocks to the group or bypass existing reinforced blocks|
+|ADMINS|Can add or remove admins|
+|MODS|Can add or remove mods|
+|MEMBERS|Can add or remove members|
+|PASSWORD|Can add or remove password to the group|
+|SUBGROUP|Can add subgroup|
+|PERMS|**Warning:** Can modify the permissions a PlayerType has|
+|DELETE|Can delete the group|
+|JOIN_PASSWORD|Can specify which PlayerType a player will be, when they join with a password|
+|MERGE|Can merge groups with another group they have MERGE permissions on|
+|LIST_PERMS|Can list the permissions of any PlayerType|
+|TRANSFER| Can transfer the group from one OWNER to another person. Does not affect other owners on the group|
+|CROPS|Allows access to reinforced crops|
+
+>**Note:** An owner can always edit permissions, even if they remove perms permission for playertype owners. 
+
 ### Editing PlayerType Permissions
 
+You can list the permissions of a PlayerType with `/nllp group-name`.
+
+To add a permission to a PlayerType type `/nlmp group-name add PlayerType permission-name`. 
+
+You can also remove a permission from a PlayerType with `/nlmp group-name remove PlayerType permission-name`.
+
+>**Example:** `/nlmp Dr_Jawa_Farm add members crops
+>
+>This will allow members on the group to harvest crops that are reinforced to this group.
+
 ## Inviting People to a Group
+
+In order to add someone to a group you must invite them _and_ specify their rank/permission level (member, mod, admin, or owner).
+
+Type `/nlip group-name player-type player-name` to invite someone to the group. 
 
 ### Joining a Group
 
@@ -63,12 +114,28 @@ Type `/nlc group-name public` to create a public group. This will allow anyone t
 
 ## Transferring a Group
 
+If you own a group and would like to transfer ownership type `/nlt group-name player-name` and it will transfer your ownership to that person. If there are multiple owners, then the other owners will not be affected.
+
 ## Removing People from a Group
+
+Use `/nlrm group-name player-name` to remove someone from the group.
 
 ## Listing People in a Group
 
+You can list the people in a group with `/nllm group-name` or you could can show a specific player type with `/nlglm group-name player-type`. 
+
+Valid PlayerTypes: members, mods, admins, owners
+
 ## Merging Groups
 
+If you have multiple groups you would like to merge than you can do so with `/nlm group-one group-to-merge-into-group1`.
+
 ## Disabling or Deleting Groups
+
+If you would like to temporarily disable a group, then type `/nldg group-name`. To enable the group again, type `/nldg group-name` to toggle it. Any reinforcements on this group will be inaccessible until the group is enabled. 
+
+If you would like to delete a group then type `/nldg group-name`. Doing this will also discipline the group, which will disable it until after server restart.  
+
+>**Warning:** Any reinforcements made on a deleted group will be **inaccessible** once the group is deleted. Use with caution.
 
 # List of Commands
