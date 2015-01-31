@@ -130,7 +130,7 @@ Use `/nlrm group-name player-name` to remove someone from the group.
 
 ## Listing People in a Group
 
-You can list the people in a group with `/nllm group-name` or you could can show a specific player type with `/nlglm group-name player-type`. 
+You can list the people in a group with `/nllm group-name` or you could can show a specific player type with `/nllm group-name player-type`. 
 
 Valid PlayerTypes: members, mods, admins, owners
 
