@@ -24,11 +24,13 @@
 
 # Creating Groups
 
-Type `/nlgc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
+Type `/nlgc group-name` to create a group that you can add reinforcements. Creating the group makes you the group owner.
 
 ## Private
 
-Type `/nlc group-name private` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
+Type `/nlc group-name` to create a group that you can add reinforcements to that is also private. A private group means that only members of the group can access it. Creating the group makes you the group owner.
+
+> **Note:** By default, `/nlc` will create a private group unless otherwise specified.
 
 Private groups restrict access to those who are members of the group and have the permissions for them.
 
@@ -143,3 +145,9 @@ If you would like to delete a group then type `/nldg group-name`. Doing this wil
 >**Warning:** Any reinforcements made on a deleted group will be **inaccessible** once the group is deleted. Use with caution.
 
 # List of Commands
+
+|Command and Usage|Description|
+|-----------------|-----------|
+|/nlcg <name> (password)
+
+> **Note:** <> = required, 
