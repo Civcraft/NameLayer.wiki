@@ -110,7 +110,7 @@ You can also remove a permission from a PlayerType with `/nlmp group-name remove
 
 In order to add someone to a group you must invite them _and_ specify their rank/permission level (member, mod, admin, or owner).
 
-Type `/nlip group-name player-type player-name` to invite someone to the group. 
+Type `/nlip group-name player-name player-type` to invite someone to the group. 
 
 ### Joining a Group
 
