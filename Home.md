@@ -114,7 +114,7 @@ Type `/nlip group-name player-name player-type` to invite someone to the group.
 
 ### Joining a Group
 
-The invited player will have to type `/nla group-name` to accept the invitation.
+The invited player will have to type `/nlag group-name` to accept the invitation.
 
 ### Leaving a Group
 
