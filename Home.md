@@ -11,8 +11,10 @@
     * [Permissions Breakdown](#permissions-breakdown)
     * [Editing PlayerType Permissions](#editing-playertype-permissions)
   * [Inviting People to a Group](#inviting-people-to-a-group)
+    * [Revoking an invitation](#revoking-an-invitation)
     * [Joining a Group](#joining-a-group)
     * [Leaving a Group](#leaving-a-group)
+    * [Promoting/Demoting a Player](#promoting-demoting-a-player)
   * [Transferring a Group](#transferring-a-group)
   * [Removing People from a Group](#removing-people-from-a-group)
   * [Listing People in a Group](#listing-people-in-a-group)  
@@ -112,6 +114,10 @@ In order to add someone to a group you must invite them _and_ specify their rank
 
 Type `/nlip group-name player-name player-type` to invite someone to the group. 
 
+### Revoking an Invitation
+
+Type `/nlri group-name player-name` to revoke someone's invitation.
+
 ### Joining a Group
 
 The invited player will have to type `/nlag group-name` to accept the invitation.
@@ -119,6 +125,10 @@ The invited player will have to type `/nlag group-name` to accept the invitation
 ### Leaving a Group
 
 Type `/nlleg group-name` to leave the group.
+
+### Promoting Demoting a Player
+
+Type `/nlpp group-name player-name player-type`
 
 ## Transferring a Group
 
@@ -155,12 +165,14 @@ If you would like to delete a group then type `/nldg group-name`. Doing this wil
 |`/nlcg <group> [group-type] [password]`| Creates a group, default is private unless public is specified|
 |`/nldg <group>|Deletes a group`|
 |`/nlip <group> <player-name> [rank]`| Invite player to the group, default is member unless another rank is specified|
+|`/nlri <group> <player-name>`|Revoke Player's invitation to a group|
 |`/nljg <group> <password>`|Join a password protected group|
 |`/nlag <group>`| Accept the invite the group|
 |`/nlleg <group>`|Leave a group group|
 |`/nllg [page]`|List groups|
 |`/nllgt`| List group types (private and public)|
 |`/nllci`| List all group invitations|
+|`/nlpp <group> <player> <rank>`| Promote/Demote Player's rank within group|
 |`/nlrm <group> <member>`|Remove a player from a group|
 |`/nltg <group> <player>`|Transfer ownership of a group to a player|
 |`/nlsp <group> <password>`|Add a password to a group|
