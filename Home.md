@@ -65,12 +65,14 @@ Type `/nlj group-name password123` to join a passworded group.
 
 You can list your groups with `/nllg`
 
+OP, or console can run this command `/nllg <playername>` to list the groups for that player, it will give all groups in one command
+
 ## Ranks or PlayerTypes
 
 PlayerTypes are the ranks in a citadel group. Owner is the highest rank and member the lowest. Owners have all permissions and can always edit permissions for other groups (even if they try to remove perms permission from owners).
 
-1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS
-2. Admins - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS
+1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS, GROUPSTATS
+2. Admins - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS GROUPSTATS
 3. Moderators - DOORS CHESTS BLOCKS MEMBERS CROPS
 4. Members - DOORS CHESTS
 5. Subgroup - TODO
@@ -94,6 +96,7 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 |LIST_PERMS|Can list the permissions of any PlayerType|
 |TRANSFER| Can transfer the group from one OWNER to another person. Does not affect other owners on the group|
 |CROPS|Allows access to reinforced crops|
+|GROUPSTATS|Allows access to use GroupStats Command|
 
 >**Note:** An owner can always edit permissions, even if they remove perms permission for playertype owners. 
 
@@ -162,7 +165,7 @@ If you would like to delete a group then type `/nldg group-name`. Doing this wil
 If you want to set a default group for using citadel reinforce or fortification mode `/ctf` or `/ctr`
 Run the command `/nlsdg <groupname>`
 
-To change your default group use the same command `/nlsdg <groupname` 
+To change your default group use the same command `/nlsdg <groupname>` 
 
 To get your current default group use `/nlgdg` and it will return your current default group
 
@@ -190,5 +193,5 @@ To get your current default group use `/nlgdg` and it will return your current d
 |`/nlmp <group> <remove> <Rank> <PermissionType>`|Remove a permission from a rank within a group|
 |`/nllp <group> <Rank>`|List the permissions a rank has within a group|
 |`/nltaai`|Toggle auto acceptance of invites|
-|`/nlsdg`<group>|Set or Change Default Group|
+|`/nlsdg <group>`|Set or Change Default Group|
 |`/nlgdg`|Returns current default group|
