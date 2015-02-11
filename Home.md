@@ -20,6 +20,7 @@
   * [Listing People in a Group](#listing-people-in-a-group)  
   * [Merging Groups](#merging-groups)
   * [Disabling or Deleting Groups](#disabling-or-deleting-groups)
+  * [Setting or Changing Default Group](#setting-or-changing-default-group)
 * [List of Commands](#list-of-commands)
 
 # Introduction
@@ -156,6 +157,15 @@ If you would like to delete a group then type `/nldg group-name`. Doing this wil
 
 >**Warning:** Any reinforcements made on a deleted group will be **inaccessible** once the group is deleted. Use with caution.
 
+## Setting or Changing Default Group
+
+If you want to set a default group for using citadel reinforce or fortification mode `/ctf` or `/ctr`
+Run the command `/nlsdg <groupname>`
+
+To change your default group use the same command `/nlsdg <groupname` 
+
+To get your current default group use `/nlgdg` and it will return your current default group
+
 # List of Commands
 
 > **Note:** <> = required, [] = optional
@@ -180,3 +190,5 @@ If you would like to delete a group then type `/nldg group-name`. Doing this wil
 |`/nlmp <group> <remove> <Rank> <PermissionType>`|Remove a permission from a rank within a group|
 |`/nllp <group> <Rank>`|List the permissions a rank has within a group|
 |`/nltaai`|Toggle auto acceptance of invites|
+|`/nlsdg`<group>|Set or Change Default Group|
+|`/nlgdg`|Returns current default group|
