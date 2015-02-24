@@ -136,7 +136,7 @@ Type `/nlpp group-name player-name player-type`
 
 ## Transferring a Group
 
-If you own a group and would like to transfer ownership type `/nlt group-name player-name` and it will transfer your ownership to that person. If there are multiple owners, then the other owners will not be affected.
+If you own a group and would like to transfer ownership type `/nltg group-name player-name` and it will transfer your ownership to that person. If there are multiple owners, then the other owners will not be affected.
 
 ## Removing People from a Group
 
