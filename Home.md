@@ -154,9 +154,9 @@ If you have multiple groups you would like to merge than you can do so with `/nl
 
 ## Disabling or Deleting Groups
 
-If you would like to temporarily disable a group, then type `/nldg group-name`. To enable the group again, type `/nldg group-name` to toggle it. Any reinforcements on this group will be inaccessible until the group is enabled. 
+If you would like to temporarily disable a group, then type `/nldig group-name`. To enable the group again, type `/nldig group-name` to toggle it. Any reinforcements on this group will be inaccessible until the group is enabled. This is an admin command only.
 
-If you would like to delete a group then type `/nldg group-name`. Doing this will also discipline the group, which will disable it until after server restart.  
+If you would like to delete a group then type `/nldg group-name`. The group's reinforcement will stay on the map but no one will be able to access them.
 
 >**Warning:** Any reinforcements made on a deleted group will be **inaccessible** once the group is deleted. Use with caution.
 
