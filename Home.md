@@ -176,7 +176,7 @@ To get your current default group use `/nlgdg` and it will return your current d
 |Command and Usage|Description|
 |-----------------|-----------|
 |`/nlcg <group> [group-type] [password]`| Creates a group, default is private unless public is specified|
-|`/nldg <group>|Deletes a group`|
+|`/nldg <group>`|Deletes a group|
 |`/nlip <group> <player-name> [rank]`| Invite player to the group, default is member unless another rank is specified|
 |`/nlri <group> <player-name>`|Revoke Player's invitation to a group|
 |`/nljg <group> <password>`|Join a password protected group|
