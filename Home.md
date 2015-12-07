@@ -150,7 +150,7 @@ Valid PlayerTypes: members, mods, admins, owners
 
 ## Merging Groups
 
-If you have multiple groups you would like to merge than you can do so with `/nlmg group-one group-to-merge-into-group1`.
+If you have multiple groups you would like to merge than you can do so with `/nlmg group-one group-to-merge-into-group-one`.
 
 ## Disabling or Deleting Groups
 
