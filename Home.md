@@ -191,6 +191,8 @@ To get your current default group use `/nlgdg` and it will return your current d
 |`/nlsp <group> <password>`|Add a password to a group|
 |`/nlmp <group> <add> <Rank> <PermissionType>`|Grant a permission to a rank within a group|
 |`/nlmp <group> <remove> <Rank> <PermissionType>`|Remove a permission from a rank within a group|
+|`/nllm <group> `|List the people in a group|
+|`/nllm <group> <player-type> `|List the people in a group for a specific player type|
 |`/nllp <group> <Rank>`|List the permissions a rank has within a group|
 |`/nltaai`|Toggle auto acceptance of invites|
 |`/nlsdg <group>`|Set or Change Default Group|
