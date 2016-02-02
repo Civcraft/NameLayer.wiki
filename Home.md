@@ -74,7 +74,7 @@ Nested groups can be listed in an indented hierarchy using `/nllsg [group]`. If 
 
 PlayerTypes are the ranks in a citadel group. Owner is the highest rank and member the lowest. Owners have all permissions and can always edit permissions for other groups (even if they try to remove perms permission from owners).
 
-1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS, GROUPSTATS
+1. Owner - DOORS, CHESTS, BLOCKS, ADMINS, MODS, MEMBERS, PASSWORD, SUBGROUP, PERMS, DELETE, MERGE LIST_PERMS, TRANSFER, CROPS, GROUPSTATS, LINKING
 2. Admins - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS GROUPSTATS
 3. Moderators - DOORS CHESTS BLOCKS MEMBERS CROPS
 4. Members - DOORS CHESTS
@@ -99,6 +99,7 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 |TRANSFER| Can transfer the group from one OWNER to another person. Does not affect other owners on the group|
 |CROPS|Allows access to reinforced crops|
 |GROUPSTATS|Allows access to use GroupStats Command|
+|LINKING|Can nest and un-nest the group|
 
 >**Note:** An owner can always edit permissions, even if they remove perms permission for playertype owners. 
 
