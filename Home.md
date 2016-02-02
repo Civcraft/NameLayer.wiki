@@ -20,6 +20,7 @@
   * [Listing People in a Group](#listing-people-in-a-group)  
   * [Merging Groups](#merging-groups)
   * [Disabling or Deleting Groups](#disabling-or-deleting-groups)
+  * [Linking and Unlinking Groups](#linking-and-unlinking-groups)
   * [Setting or Changing Default Group](#setting-or-changing-default-group)
 * [List of Commands](#list-of-commands)
 
@@ -67,6 +68,8 @@ You can list your groups with `/nllg`
 
 OP, or console can run this command `/nllg <playername>` to list the groups for that player, it will give all groups in one command
 
+Nested groups can be listed in an indented hierarchy using `/nllsg [group]`. If no group is passed to the command, then all your groups will be listed. If a group is passed, then the hierarchy for just that group will be listed.
+
 ## Ranks or PlayerTypes
 
 PlayerTypes are the ranks in a citadel group. Owner is the highest rank and member the lowest. Owners have all permissions and can always edit permissions for other groups (even if they try to remove perms permission from owners).
@@ -75,7 +78,6 @@ PlayerTypes are the ranks in a citadel group. Owner is the highest rank and memb
 2. Admins - DOORS CHESTS BLOCKS MODS MEMBERS PASSWORD LIST_PERMS CROPS GROUPSTATS
 3. Moderators - DOORS CHESTS BLOCKS MEMBERS CROPS
 4. Members - DOORS CHESTS
-5. Subgroup - TODO
 
 ### Permissions Breakdown
 
@@ -144,7 +146,7 @@ Use `/nlrm group-name player-name` to remove someone from the group.
 
 ## Listing People in a Group
 
-You can list the people in a group with `/nllm group-name` or you could can show a specific player type with `/nllm group-name player-type`. 
+You can list the people in a group with `/nllm group-name` or you could can show a specific player type with `/nllm group-name player-type`. This will list all members including those inherited from super-groups. To list the people in the group excluding inherited members, use `/nllcm <group-name>`.
 
 Valid PlayerTypes: members, mods, admins, owners
 
@@ -159,6 +161,12 @@ If you would like to temporarily disable a group, then type `/nldig group-name`.
 If you would like to delete a group then type `/nldg group-name`. The group's reinforcement will stay on the map but no one will be able to access them.
 
 >**Warning:** Any reinforcements made on a deleted group will be **inaccessible** once the group is deleted. Use with caution.
+
+## Linking and Unlinking Groups
+
+Groups can be nested using the `/nllink <super-group> <sub-group>` command, and then un-nested using `/unlink <super-group> <sub-group>`. Sub-groups will inherit all of the members from the super-group, meaning all of the super-group members can access the sub-group as if it were an extension of the super-group. However, upon unlinking the members from the super-group will be removed and the sub-group members will go back to how they were. A group may have only one super-group, but can have many sub-groups.
+
+For player-type ranks, the higher ranks will override lower ranks in the inheritance chain. For instance, if Player1 is mod in a GroupA and a member in GroupB, then making GroupA the super-group of GroupB mean that Player1 becomes a mod in GroupB. However, if GroupB is the super-group GroupA instead, then his player-type in these two groups does not change. 
 
 ## Setting or Changing Default Group
 
@@ -183,6 +191,7 @@ To get your current default group use `/nlgdg` and it will return your current d
 |`/nlag <group>`| Accept the invite the group|
 |`/nlleg <group>`|Leave a group group|
 |`/nllg [page]`|List groups|
+|`/nllsg [group] `|Lists nested groups|
 |`/nllgt`| List group types (private and public)|
 |`/nllci`| List all group invitations|
 |`/nlpp <group> <player> <rank>`| Promote/Demote Player's rank within group|
@@ -192,8 +201,11 @@ To get your current default group use `/nlgdg` and it will return your current d
 |`/nlmp <group> <add> <Rank> <PermissionType>`|Grant a permission to a rank within a group|
 |`/nlmp <group> <remove> <Rank> <PermissionType>`|Remove a permission from a rank within a group|
 |`/nllm <group> `|List the people in a group|
+|`/nllcm <group> `|List the people in a group excluding inherited members|
 |`/nllm <group> <player-type> `|List the people in a group for a specific player type|
 |`/nllp <group> <Rank>`|List the permissions a rank has within a group|
+|`/nllink <super-group> <sub-group> `|Link two groups together|
+|`/nlunlink <super-group> <sub-group> `|Unlink two groups from each other|
 |`/nltaai`|Toggle auto acceptance of invites|
 |`/nlsdg <group>`|Set or Change Default Group|
 |`/nlgdg`|Returns current default group|
